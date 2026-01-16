@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="1" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="1" time="3.081">
+    <testcase classname="US1001 kullanici dogru bilgilerle database'e baglanabilmeli" name="TC01 Kullanici database'deki bilgileri okur" time="2.589">
+        <failure message="The conversion from decimal to NCHAR is unsupported." type="com.microsoft.sqlserver.jdbc.SQLServerException">
+            <![CDATA[Given kullanici HMC veri tabanina baglanir..................................passed
+And kullanici "tHOTELROOM" tablosundaki "Price" verilerini alir.............passed
+And kullanici "Price" sutunundaki verileri okur.............................failed
+
+StackTrace:
+com.microsoft.sqlserver.jdbc.SQLServerException: The conversion from decimal to NCHAR is unsupported.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDriverError(SQLServerException.java:234)
+	at com.microsoft.sqlserver.jdbc.DataTypes.throwConversionError(DataTypes.java:1112)
+	at com.microsoft.sqlserver.jdbc.ServerDTVImpl.getValue(dtv.java:3704)
+	at com.microsoft.sqlserver.jdbc.DTV.getValue(dtv.java:247)
+	at com.microsoft.sqlserver.jdbc.Column.getValue(Column.java:190)
+	at com.microsoft.sqlserver.jdbc.SQLServerResultSet.getValue(SQLServerResultSet.java:2053)
+	at com.microsoft.sqlserver.jdbc.SQLServerResultSet.getValue(SQLServerResultSet.java:2039)
+	at com.microsoft.sqlserver.jdbc.SQLServerResultSet.getNString(SQLServerResultSet.java:2533)
+	at stepdefinitions.HMC_db_Stepdefinitions.kullanici_sutunundaki_verileri_okur(HMC_db_Stepdefinitions.java:34)
+	at ✽.kullanici "Price" sutunundaki verileri okur(file:///Users/apple/IdeaProjects/batch59_JDBC/src/test/resources/features/US1001_DatabaseRead.feature:10)
+]]>
+        </failure>
+    </testcase>
+</testsuite>
